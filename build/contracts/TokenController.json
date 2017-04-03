@@ -1,5 +1,5 @@
 {
-  "contract_name": "TokenController",
+  "contract_name": "Controller",
   "abi": [
     {
       "constant": false,
@@ -74,5 +74,5 @@
   ],
   "networks": {},
   "schema_version": "0.0.5",
-  "updated_at": 1491224275397
+  "updated_at": 1491228511514
 }
