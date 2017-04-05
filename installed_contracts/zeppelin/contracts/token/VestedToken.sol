@@ -1,10 +1,10 @@
 pragma solidity ^0.4.8;
 
 
-import "./StandardToken.sol";
+import "./ERC20.sol";
 
 
-contract VestedToken is StandardToken {
+contract VestedToken is ERC20 {
   struct TokenGrant {
     address granter;
     uint256 value;
